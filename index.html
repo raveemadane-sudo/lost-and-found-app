@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>सापडले आणि हरवले - प्रवेश</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>सापडले आणि हरवले ॲप</h1>
+            <p>तुमची हरवलेली वस्तू सुरक्षितपणे परत मिळवा.</p>
+        </header>
+
+        <div class="form-box">
+            
+            <form id="signInForm" class="form-group active">
+                <h2>सदस्य व्हा (Sign In)</h2>
+                <input type="email" id="signInEmail" placeholder="ईमेल ॲड्रेस" required>
+                <input type="password" id="signInPassword" placeholder="पासवर्ड" required>
+                <button type="submit">लॉग इन</button>
+                <p class="switch-text">नवीन आहात? <span id="switchToSignUp">येथे नोंदणी करा (Sign Up)</span></p>
+            </form>
+
+            <form id="signUpForm" class="form-group hidden">
+                <h2>नोंदणी करा (Sign Up)</h2>
+                <input type="text" id="signUpName" placeholder="तुमचे पूर्ण नाव" required>
+                <input type="email" id="signUpEmail" placeholder="ईमेल ॲड्रेस" required>
+                <input type="password" id="signUpPassword" placeholder="पासवर्ड (किमान ६ अक्षरे)" required>
+                <input type="password" id="signUpConfirmPassword" placeholder="पासवर्डची पुनर्तपासणी" required>
+                <button type="submit">नोंदणी पूर्ण करा</button>
+                <p class="switch-text">सदस्य आहात? <span id="switchToSignIn">येथे लॉग इन करा (Sign In)</span></p>
+            </form>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

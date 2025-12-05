@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>डॅशबोर्ड - सापडले आणि हरवले</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <div class="container dashboard">
+        <header>
+            <h1>नमस्ते, [वापरकर्त्याचे नाव]!</h1>
+            <p>तुम्हाला मदत करण्यासाठी आम्ही आहोत. एक पर्याय निवडा:</p>
+            <button id="logoutBtn" class="logout-button">बाहेर पडा (Logout)</button>
+        </header>
+
+        <div class="option-grid">
+            <div id="searchItemBtn" class="option-card search">
+                <h2>वस्तू शोधा</h2>
+                <p>हरवलेली वस्तू ॲपमध्ये पोस्ट झाली आहे का ते तपासा.</p>
+            </div>
+            <div id="postItemBtn" class="option-card post">
+                <h2>वस्तू पोस्ट करा</h2>
+                <p>तुम्हाला कोणतीही वस्तू किंवा डॉक्युमेंट सापडले असल्यास, इथे माहिती द्या.</p>
+            </div>
+        </div>
+
+        <div id="postingSection" class="form-group hidden-section">
+            <h2>मिळालेल्या वस्तूची माहिती भरा</h2>
+            <form id="postFoundItemForm">
+                
+                <label for="itemType">वस्तूचा प्रकार:</label>
+                <select id="itemType" required>
+                    <option value="">निवडा...</option>
+                    <option value="ID/Document">ओळखपत्र/डॉक्युमेंट (उदा. आधार, पॅन)</option>
+                    <option value="Wallet/Purse">वॉलेट/पर्स</option>
+                    <option value="Keys">चावी</option>
+                    <option value="Electronics">इलेक्ट्रॉनिक्स</option>
+                    <option value="Other">इतर</option>
+                </select>
+
+                <label for="itemDescription">वस्तूचे थोडक्यात वर्णन:</label>
+                <textarea id="itemDescription" rows="3" placeholder="उदा. काळ्या रंगाचे वॉलेट, त्यात एकच लायब्ररी कार्ड आहे." required></textarea>
+
+                <label for="itemLocation">सापडण्याचे ठिकाण (अचूक):</label>
+                <input type="text" id="itemLocation" placeholder="उदा. शिवाजीनगर बस स्टॉपजवळ, पुणे" required>
+
+                <label for="itemImage">वस्तूचा फोटो अपलोड करा:</label>
+                <input type="file" id="itemImage" accept="image/*" required>
+                
+                <label for="securityQuestion">खाजगी पडताळणी प्रश्न:</label>
+                <input type="text" id="securityQuestion" placeholder="उदाहरण: या वस्तूमध्ये कोणती खास खूण आहे?" required>
+                
+                <label for="securityAnswer">तुमचे उत्तर (केवळ सिस्टीमसाठी):</label>
+                <input type="text" id="securityAnswer" placeholder="तुमच्या प्रश्नाचे खाजगी उत्तर इथे लिहा." required>
+
+                <button type="submit">पोस्ट तयार करा</button>
+                <p id="hidePostForm" class="switch-text">पोस्ट करणे रद्द करा</p>
+            </form>
+        </div>
+
+        <div id="searchSection" class="hidden-section">
+            <h2>हरवलेल्या वस्तूंच्या पोस्ट</h2>
+            <div id="lostItemsList">
+                <p>वस्तूंच्या पोस्टची यादी इथे JavaScript द्वारे दिसेल...</p>
+            </div>
+             <p id="hideSearchSection" class="switch-text">शोधणे रद्द करा</p>
+        </div>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
